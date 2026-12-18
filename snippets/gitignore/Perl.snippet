@@ -1,4 +1,3 @@
-!Build/
 .last_cover_stats
 /META.yml
 /META.json
@@ -19,6 +18,7 @@ nytprof.out
 # Module::Build
 _build/
 Build
+!Build/
 Build.bat
 
 # Module::Install
@@ -33,4 +33,10 @@ inc/
 /MANIFEST.bak
 /pm_to_blib
 /*.zip
+
+# Carton/Carmel
+/local/
+/.carmel/
+# cpanfile.snapshot should generally be ignored for library code, otherwise included
+# cpanfile.snapshot
 

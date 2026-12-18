@@ -4,7 +4,11 @@
 *.log
 
 # Cache
-/cache/*
+/cache/**
+# Let Git reach the listed files while skipping deeper generated directories.
+!/cache/*/
+!/cache/smarty/cache/
+!/cache/smarty/compile/
 !/cache/.htaccess
 !/cache/cachefs/index.php
 !/cache/deprecated.txt
@@ -70,7 +74,6 @@
 /composer.lock
 *.hot-update.js
 *.hot-update.json
-
 
 /admin-dev/autoupgrade/*
 !/admin-dev/autoupgrade/index.php
@@ -170,5 +173,4 @@ themes/default-bootstrap/modules/*/mails/*
 !var/SymfonyRequirements.php
 /vendor/
 /web/bundles/
-
 
